@@ -1,0 +1,54 @@
+# Python
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+
+# Virtual Environment
+
+venv/
+env/
+ENV/
+
+# Data files
+
+backend/data/*.csv
+backend/outputs/*.csv
+
+# Model files
+
+backend/models/*.pkl
+
+# Logs
+
+*.log
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# Node / Frontend
+
+node_modules/
+dist/
+build/
+.vite/
+
+# Env files
+
+.env
+.env.local
+
+# VS Code
+
+.vscode/
+
+# Misc
+
+*.zip
+*.tar
+*.gz

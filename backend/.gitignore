@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+models/*.pkl
+outputs/*.csv
+outputs/*.json
+outputs/plots/*.png
+.DS_Store
